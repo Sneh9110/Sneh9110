@@ -40,6 +40,7 @@ contact     : snehonpurpose@gmail.com
 
 | 🥇 | **Robofest Gujarat 5.0 Winner** — Led autonomous boat project to a **₹7.5 Lakh prize**. Architected GPS navigation, system design, and defended before judges. |
 |---|---|
+| 🥇 | **E-Rakshak Hackathon** — CCTV Surveillance Intelligence System,  won consolation prize organized by Surat City Police. |
 | 📜 | **GUJCOST Patent** — NAUTIX autonomous surface vehicle, patented under Gujarat government's innovation program. |
 | 🎯 | **Hack on Hills Finalist** — NIT Hamirpur · Top 60 of **3,000+ teams** nationwide. |
 | 🎯 | **DSU DevHacks Finalist** — Bengaluru · Top 60 of **2,000+ teams** nationwide. |
