@@ -157,8 +157,8 @@ AI-powered platform to analyze digital footprints and generate actionable risk p
 
 <div align="center">
 
-[![Sneh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<Sneh9110>&theme=dracula)
-](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Sneh's github activity graph]([https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=<Sneh9110>&theme=dracula](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ashutosh00710)](https://github.com/ashutosh00710/github-readme-activity-graph))
+]
 
 </div>
 
